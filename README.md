@@ -1,2 +1,1 @@
-# Blog-2
-Logic Building
+# Logic Building
